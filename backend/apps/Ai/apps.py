@@ -2,4 +2,4 @@ from django.apps import AppConfig
 
 
 class AiConfig(AppConfig):
-    name = 'Ai'
+    name = 'apps.Ai'

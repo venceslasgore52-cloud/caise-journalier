@@ -2,4 +2,4 @@ from django.apps import AppConfig
 
 
 class RaportsConfig(AppConfig):
-    name = 'raports'
+    name = 'apps.raports'
